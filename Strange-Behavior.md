@@ -23,6 +23,8 @@ http://johnmacfarlane.net/babelmark2/?normalize=1&text=%5Ba%5D(b%60)%60
     MD4C 0.2.2
     s9e\TextFormatter (Fatdown/PHP)
 
+See also: Backtick inside "(...)" part of an inline link: https://github.com/jgm/CommonMark/issues/439
+
 ### Regarding autolinks
 
 ```
