@@ -1,0 +1,11 @@
+## Precedence Rules
+
+Should be simplified and clarified.
+
+https://github.com/cmonmark/cmonmark/wiki/Strange-Behavior#different-parts-of-an-inline-link-have-different-precedence-rules
+
+Backtick inside "(...)" part of an inline link: https://github.com/jgm/CommonMark/issues/439
+
+Precedence of link within link: https://github.com/jgm/CommonMark/issues/193
+
+Precedence rules of inline marks: https://github.com/jgm/CommonMark/issues/438
