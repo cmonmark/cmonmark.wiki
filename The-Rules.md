@@ -2,7 +2,7 @@ This page tries to formulate the basic rules of CommonMark without going into th
 
 * the input is a sequence of Unicode code points, which are called "characters" (en/decoding is not part of the spec, but "a conforming parser may be limited to a certain encoding")
 
-* the input is split into "lines" (but is this normative)?
+* the input is split into "lines" (the spec isn't too explicit about that)
 
 * awkward handling of tabs (http://spec.commonmark.org/0.27/#tabs), should be removed
 
@@ -10,4 +10,12 @@ This page tries to formulate the basic rules of CommonMark without going into th
 
 * a document is a sequence of blocks (http://spec.commonmark.org/0.27/#blocks-and-inlines)
 
-  * "container" and "leaf" blocks (probably unnecessary until a AST is formalized)
+  * "container" and "leaf" blocks (probably unnecessary definitions until an AST is formalized)
+
+  * (this is currently not specified) The lines are processed top to bottom
+    * For each "unclaimed" line it is checked (in order of block precedence) if it can start a block
+    * The following lines can be "peeked"
+    * If successful, the end of the block is determined, if not, the yet unclaimed line is checked for the next type of block (in order of block precedence).
+    * If successful, a new sequence of lines can appear for nested parsing (same rules as top-level block parsing)
+
+  * precedence between blocks is not clearly specified
