@@ -1,0 +1,4 @@
+This page tries to formulate the basic rules of CommonMark without going into the details of individual block and inline elements.
+
+* the input is a sequence of Unicode code points, which are called "characters" (en/decoding is not part of the spec, but "a conforming parser may be limited to a certain encoding")
+
