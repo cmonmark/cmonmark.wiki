@@ -25,3 +25,8 @@ This page tries to formulate the basic rules of CommonMark without going into th
     * the "indented code" block just happens to have a high priority
 
   * important features "can interrupt a paragraph" and "allows lazy continuation"
+
+  * unmatched lines are collected
+    * they can be "claimed" after the fact (e.g. setext headings)
+    * if a blank line is reached, all leftover lines form a "paragraph"
+      * except there's yet another detail: link definitions
