@@ -19,3 +19,7 @@ This page tries to formulate the basic rules of CommonMark without going into th
     * If successful, a new sequence of lines can appear for nested parsing (same rules as top-level block parsing)
 
   * precedence between blocks is not clearly specified
+    * all rules that mention "0-3 spaces of indentation", imply that they have lower priority than "indented code" blocks
+
+  * *every* block can be indented by any number of spaces
+    * the "indented code" block just happens to have a high priority
