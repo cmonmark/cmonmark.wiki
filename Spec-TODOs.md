@@ -1,3 +1,9 @@
+## Simplify
+
+The *normative* part should be as short as possible.
+
+One should be able to implement a conforming parser during reading the normative part *in a single pass*.
+
 ## Precedence Rules
 
 Should be simplified and clarified.
