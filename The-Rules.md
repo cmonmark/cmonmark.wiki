@@ -23,3 +23,5 @@ This page tries to formulate the basic rules of CommonMark without going into th
 
   * *every* block can be indented by any number of spaces
     * the "indented code" block just happens to have a high priority
+
+  * important features "can interrupt a paragraph" and "allows lazy continuation"
