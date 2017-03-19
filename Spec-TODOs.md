@@ -1,3 +1,6 @@
+Are breaking changes allowed?
+https://talk.commonmark.org/t/how-is-it-decided-if-a-breaking-change-with-existing-markdown-implementations-is-acceptable/2179
+
 ## Simplify
 
 The *normative* part should be as short as possible.
