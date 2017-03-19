@@ -49,3 +49,7 @@ http://johnmacfarlane.net/babelmark2/?normalize=1&text=%5Bautolink+wins%3A+%3Cht
 Inconsistent escape handling in link/autolink destinations: https://github.com/jgm/CommonMark/issues/445
 
 Backslash escapes inside link destinations: https://talk.commonmark.org/t/backslash-escapes-inside-link-destinations/2312
+
+## Link vs Image
+
+Precedence of link within link: https://github.com/jgm/CommonMark/issues/193
