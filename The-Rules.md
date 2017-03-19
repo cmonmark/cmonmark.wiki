@@ -9,3 +9,5 @@ This page tries to formulate the basic rules of CommonMark without going into th
 * `U+0000` must be replaced by `U+FFFD` (but when exactly?)
 
 * a document is a sequence of blocks (http://spec.commonmark.org/0.27/#blocks-and-inlines)
+
+  * "container" and "leaf" blocks (probably unnecessary until a AST is formalized)
