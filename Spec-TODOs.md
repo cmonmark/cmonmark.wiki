@@ -10,6 +10,14 @@ Normative text should use links the formal definitions like "character" and "spa
 
 The normative part should be as short as possible.
 
+## Handling of Tabs
+
+http://spec.commonmark.org/0.27/#tabs
+
+Tabs should not be allowed for indentation.
+
+Compatibility with old Markdown documents might require a separate conversion step that converts tabs to spaces.
+
 ## Precedence Rules
 
 Should be simplified and clarified.
