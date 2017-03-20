@@ -50,6 +50,8 @@ Sticking to this rule just obscures the reason why it is there (because indented
 
 http://johnmacfarlane.net/babelmark2/?normalize=1&text=%60%60%60%0Acode%0A++++%60%60%60
 
+Example 105 would have to be changed: http://spec.commonmark.org/0.27/#example-105
+
 Embracing precedence and allowing arbitrary indentation would mean that constructs that may interrupt paragraphs can now be actually indented arbitrarily, but only when they actually interrupt a paragraph, e.g.
 
 ```
