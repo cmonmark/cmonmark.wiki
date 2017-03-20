@@ -49,3 +49,20 @@ There is no need to restrict the indentation of *closing* fences!
 Sticking to this rule just obscures the reason why it is there (because indented code has higher precedence).
 
 http://johnmacfarlane.net/babelmark2/?normalize=1&text=%60%60%60%0Acode%0A++++%60%60%60
+
+Embracing precedence and allowing arbitrary indentation would mean that constructs that may interrupt paragraphs can now be actually indented arbitrarily, but only when they actually interrupt a paragraph, e.g.
+
+````
+some text
+    ```
+    code
+    ```
+````
+
+http://johnmacfarlane.net/babelmark2/?normalize=1&text=some+text%0A++++%60%60%60%0A++++code%0A++++%60%60%60
+
+For comparison, the same situation with 3 spaces for indentation:
+
+http://johnmacfarlane.net/babelmark2/?normalize=1&text=some+text%0A+++%60%60%60%0A+++code%0A+++%60%60%60
+
+Most implementation currently consider this an *inline code span* instead of a *code block*!
