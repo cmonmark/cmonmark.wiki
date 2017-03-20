@@ -32,3 +32,20 @@ Backtick inside "(...)" part of an inline link: https://github.com/jgm/CommonMar
 Precedence of link within link: https://github.com/jgm/CommonMark/issues/193
 
 Precedence rules of inline marks: https://github.com/jgm/CommonMark/issues/438
+
+## Block indentation
+
+The zero-to-three spaces rule should be removed (or rather made non-normative).
+There is no need to restrict the indentation of *closing* fences!
+
+````
+<-- the line starts here
+   ```
+   code
+    ```
+^^^^ 4 spaces indentation
+````
+
+Sticking to this rule just obscures the reason why it is there (because indented code has higher precedence).
+
+http://johnmacfarlane.net/babelmark2/?normalize=1&text=%60%60%60%0Acode%0A++++%60%60%60
