@@ -52,6 +52,18 @@ http://johnmacfarlane.net/babelmark2/?normalize=1&text=%60%60%60%0Acode%0A++++%6
 
 Embracing precedence and allowing arbitrary indentation would mean that constructs that may interrupt paragraphs can now be actually indented arbitrarily, but only when they actually interrupt a paragraph, e.g.
 
+```
+some text
+    > quote
+    > quote
+```
+
+http://johnmacfarlane.net/babelmark2/?normalize=1&text=some+text%0A++++%3E+quote%0A++++%3E+quote
+
+This is actually closer to `Markdown.pl`!
+
+Same example with fenced code block:
+
 ````
 some text
     ```
