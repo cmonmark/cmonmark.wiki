@@ -43,6 +43,10 @@ All block elements should work like this.
 
 The end condition may also be defined in a way to match the line *after* the last line in the block (most commonly, a blank line will be an end condition but it will not be part of the block but discarded instead).
 
+In fact, that's already used in HTML block rules 6 and 7:
+
+> End condition: line is followed by a blank line.
+
 ## Block indentation
 
 The zero-to-three spaces rule should be removed (or rather made non-normative).
