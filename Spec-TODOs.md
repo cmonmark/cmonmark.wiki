@@ -33,6 +33,16 @@ Precedence of link within link: https://github.com/jgm/CommonMark/issues/193
 
 Precedence rules of inline marks: https://github.com/jgm/CommonMark/issues/438
 
+## Generalize HTML block start and end conditions
+
+HTML blocks (http://spec.commonmark.org/0.27/#html-blocks) start with a line that meets a "start condition" and end with a line that meets a matching "end condition" (or at the end of the container).
+
+Start and end conditions may be on the same line.
+
+All block elements should work like this.
+
+The end condition may also be defined in a way to match the line *after* the last line in the block (most commonly, a blank line will be an end condition but it will not be part of the block but discarded instead).
+
 ## Block indentation
 
 The zero-to-three spaces rule should be removed (or rather made non-normative).
