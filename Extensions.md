@@ -11,3 +11,5 @@ http://pandoc.org/MANUAL.html#extension-multiline_tables
 http://pandoc.org/MANUAL.html#extension-grid_tables
 
 http://pandoc.org/MANUAL.html#extension-pipe_tables
+
+http://fletcher.github.io/MultiMarkdown-4/tables
