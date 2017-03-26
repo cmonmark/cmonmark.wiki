@@ -2,6 +2,8 @@
 
 https://talk.commonmark.org/t/tables-in-pure-markdown/
 
+some corner cases: https://talk.commonmark.org/t/tables-in-pure-markdown/81/29
+
 https://talk.commonmark.org/t/parsing-strategy-for-tables/
 
 http://pandoc.org/MANUAL.html#extension-simple_tables
