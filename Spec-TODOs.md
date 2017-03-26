@@ -27,6 +27,7 @@ https://talk.commonmark.org/t/what-changed-in-commonmark/
 * fenced code blocks
 * HTML (block and inline)
 * alternative hard break syntax (`\` before line break)
+  * https://talk.commonmark.org/t/get-rid-of-two-spaces-to-indicate-explicit-linebreak-in-favor-of-backslash/
 
 ### Extensions that should be Core
 
