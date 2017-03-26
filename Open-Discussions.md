@@ -9,3 +9,5 @@ a) as list marker: https://github.com/jgm/CommonMark/wiki/Deployed-Extensions#en
 Should definitely be an extension, but it probably has implications on the question of "list interrupting a paragraph"?
 
 Lists should not interrupt paragraphs, a blank line should be forced.
+
+https://talk.commonmark.org/t/enumerated-lists-without-explicit-number-atx-headings-with-explicit-number/
