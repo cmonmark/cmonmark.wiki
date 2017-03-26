@@ -19,3 +19,7 @@ http://pandoc.org/MANUAL.html#extension-pipe_tables
 http://fletcher.github.io/MultiMarkdown-4/tables
 
 https://en.wikipedia.org/wiki/Help:Table
+
+https://michelf.ca/projects/php-markdown/extra/#table
+
+https://kramdown.gettalong.org/syntax.html#tables
