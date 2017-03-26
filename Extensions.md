@@ -1,0 +1,13 @@
+## Tables
+
+https://talk.commonmark.org/t/tables-in-pure-markdown/
+
+https://talk.commonmark.org/t/parsing-strategy-for-tables/
+
+http://pandoc.org/MANUAL.html#extension-simple_tables
+
+http://pandoc.org/MANUAL.html#extension-multiline_tables
+
+http://pandoc.org/MANUAL.html#extension-grid_tables
+
+http://pandoc.org/MANUAL.html#extension-pipe_tables
