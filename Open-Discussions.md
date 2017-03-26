@@ -13,3 +13,5 @@ Lists should not interrupt paragraphs, a blank line should be forced.
 https://talk.commonmark.org/t/enumerated-lists-without-explicit-number-atx-headings-with-explicit-number/
 
 alpha with dot, roman with paren: http://asciidoc.org/userguide.html#_numbered_lists
+
+https://talk.commonmark.org/t/alternative-1-ordered-list-syntax/
