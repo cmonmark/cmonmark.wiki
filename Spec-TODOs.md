@@ -1,5 +1,8 @@
 Are breaking changes allowed?
+
 https://talk.commonmark.org/t/how-is-it-decided-if-a-breaking-change-with-existing-markdown-implementations-is-acceptable/2179
+
+https://talk.commonmark.org/t/tables-in-pure-markdown/81/42
 
 ## Simplify
 
