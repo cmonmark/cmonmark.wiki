@@ -1,3 +1,11 @@
 ## Line Breaks
 
 https://talk.commonmark.org/t/default-line-break-handling-is-inconvenient/
+
+## List Details
+
+a) as list marker: https://github.com/jgm/CommonMark/wiki/Deployed-Extensions#enumerated-list
+
+Should definitely be an extension, but it probably has implications on the question of "list interrupting a paragraph"?
+
+Lists should not interrupt paragraphs, a blank line should be forced.
