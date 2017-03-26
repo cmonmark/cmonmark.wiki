@@ -16,6 +16,25 @@ Normative text should use links the formal definitions like "character" and "spa
 
 The normative part should be as short as possible.
 
+## Move Stuff From Core to Extensions
+
+... and probably the other way round, too?
+
+https://talk.commonmark.org/t/what-changed-in-commonmark/
+
+### Core Stuff That Should Be An Extension
+
+* fenced code blocks
+* HTML (block and inline)
+
+### Extensions that should be Core
+
+* strike-through
+
+### Stuff that was added but can probably stay in Core
+
+* alternative hard break syntax `/\n`
+
 ## Handling of Tabs
 
 http://spec.commonmark.org/0.27/#tabs
