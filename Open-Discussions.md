@@ -6,6 +6,8 @@ https://talk.commonmark.org/t/get-rid-of-two-spaces-to-indicate-explicit-linebre
 
 https://talk.commonmark.org/t/contradiction-confusion-about-cm-vs-gruber-line-breaks/
 
+https://talk.commonmark.org/t/should-new-lines-start-new-paragraphs/
+
 ## List Details
 
 a) as list marker: https://github.com/jgm/CommonMark/wiki/Deployed-Extensions#enumerated-list
