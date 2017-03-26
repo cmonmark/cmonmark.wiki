@@ -26,14 +26,11 @@ https://talk.commonmark.org/t/what-changed-in-commonmark/
 
 * fenced code blocks
 * HTML (block and inline)
+* alternative hard break syntax (`\` before line break)
 
 ### Extensions that should be Core
 
 * strike-through
-
-### Stuff that was added but can probably stay in Core
-
-* alternative hard break syntax `/\n`
 
 ## Handling of Tabs
 
