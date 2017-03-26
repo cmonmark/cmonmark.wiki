@@ -4,6 +4,8 @@ https://talk.commonmark.org/t/default-line-break-handling-is-inconvenient/
 
 https://talk.commonmark.org/t/get-rid-of-two-spaces-to-indicate-explicit-linebreak-in-favor-of-backslash/
 
+https://talk.commonmark.org/t/contradiction-confusion-about-cm-vs-gruber-line-breaks/
+
 ## List Details
 
 a) as list marker: https://github.com/jgm/CommonMark/wiki/Deployed-Extensions#enumerated-list
