@@ -23,3 +23,5 @@ https://en.wikipedia.org/wiki/Help:Table
 https://michelf.ca/projects/php-markdown/extra/#table
 
 https://kramdown.gettalong.org/syntax.html#tables
+
+docutils tables: http://repo.or.cz/docutils.git/blob/HEAD:/docutils/docutils/parsers/rst/tableparser.py
