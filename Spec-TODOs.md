@@ -16,6 +16,10 @@ Normative text should use links the formal definitions like "character" and "spa
 
 The normative part should be as short as possible.
 
+## "Readers Perspective" vs "Writers Perspective"
+
+https://github.com/jgm/CommonMark/issues/460#issuecomment-293720107
+
 ## Move Stuff From Core to Extensions
 
 ... and probably the other way round, too?
