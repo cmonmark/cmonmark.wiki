@@ -47,6 +47,8 @@ Compatibility with old Markdown documents might require a separate conversion st
 
 https://talk.commonmark.org/t/a-handful-of-small-spec-issues/109
 
+https://github.com/jgm/CommonMark/issues/464
+
 ## Precedence Rules
 
 Should be simplified and clarified.
