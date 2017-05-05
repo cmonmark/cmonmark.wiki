@@ -27,6 +27,8 @@ See also: Backtick inside "(...)" part of an inline link: https://github.com/jgm
 
 ### Regarding autolinks
 
+https://github.com/jgm/CommonMark/issues/472
+
 ```
 [autolink wins: <http://auto](link).com>
 
