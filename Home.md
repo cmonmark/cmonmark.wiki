@@ -1,5 +1,5 @@
-CʼmonMark
+CʼmonMark!
 
-CʻmonMark
+CʻmonMark!
 
-C’monMark
+C’monMark!
