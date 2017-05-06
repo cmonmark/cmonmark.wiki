@@ -31,7 +31,10 @@ a`bc`de`fg`h
 [text](a`b)c`de`fg`h
 ```
 
+http://spec.commonmark.org/dingus/?text=a%60bc%60de%60fg%60h%0A%0A%5Btext%5D(a%60b)c%60de%60fg%60h
+
 http://johnmacfarlane.net/babelmark2/?normalize=1&text=a%60bc%60de%60fg%60h%0A%0A%5Btext%5D(a%60b)c%60de%60fg%60h
+
 ### Regarding autolinks
 
 https://github.com/jgm/CommonMark/issues/472
