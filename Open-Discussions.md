@@ -21,3 +21,9 @@ https://talk.commonmark.org/t/enumerated-lists-without-explicit-number-atx-headi
 alpha with dot, roman with paren: http://asciidoc.org/userguide.html#_numbered_lists
 
 https://talk.commonmark.org/t/alternative-1-ordered-list-syntax/
+
+## HTML 6 + 7 can be interrupted by HTML 1 - 5
+
+https://talk.commonmark.org/t/end-conditions-within-end-conditions/2388
+
+https://github.com/jgm/CommonMark/pull/459
