@@ -65,3 +65,15 @@ Backslash escapes inside link destinations: https://talk.commonmark.org/t/backsl
 ## Link vs Image
 
 Precedence of link within link: https://github.com/jgm/CommonMark/issues/193
+
+## Link with and without angle bracket
+
+```
+[a](<b)c
+
+[a](<b)c>
+
+[a](<b)c>)
+```
+
+<http://spec.commonmark.org/dingus/?text=%5Ba%5D(%3Cb)c%0A%0A%5Ba%5D(%3Cb)c%3E%0A%0A%5Ba%5D(%3Cb)c%3E)>
