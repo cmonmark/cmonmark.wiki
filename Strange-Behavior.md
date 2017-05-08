@@ -77,3 +77,10 @@ Precedence of link within link: https://github.com/jgm/CommonMark/issues/193
 ```
 
 <http://spec.commonmark.org/dingus/?text=%5Ba%5D(%3Cb)c%0A%0A%5Ba%5D(%3Cb)c%3E%0A%0A%5Ba%5D(%3Cb)c%3E)>
+
+## Optionality of link destination and link title in inline link
+
+According to spec 0.27, both are optional.
+However, if only one of them is present, most implementation require it to be the link destination.
+
+http://johnmacfarlane.net/babelmark2/?normalize=1&text=%5Btext%5D(%22ti(tle%22)
