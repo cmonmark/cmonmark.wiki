@@ -49,6 +49,8 @@ https://talk.commonmark.org/t/a-handful-of-small-spec-issues/109
 
 https://github.com/jgm/CommonMark/issues/464
 
+https://talk.commonmark.org/t/tab-expansion-with-indented-code/2442
+
 ## Precedence Rules
 
 Should be simplified and clarified.
