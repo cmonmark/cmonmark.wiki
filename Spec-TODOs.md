@@ -51,6 +51,10 @@ https://github.com/jgm/CommonMark/issues/464
 
 https://talk.commonmark.org/t/tab-expansion-with-indented-code/2442
 
+https://talk.commonmark.org/t/tab-related-issues/1831
+
+https://github.com/jgm/CommonMark/issues/386
+
 ## Precedence Rules
 
 Should be simplified and clarified.
