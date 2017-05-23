@@ -56,6 +56,14 @@ link inside link?
 
 http://johnmacfarlane.net/babelmark2/?normalize=1&text=%5Bautolink+wins%3A+%3Chttp%3A%2F%2Fauto%5D(link).com%3E%0A%0A%5Bautolink+wins%5D(%3Chttp%3A%2F%2Fautolink).com%3E%0A%0A%5Bautolink+wins%3A+%3Chttp%3A%2F%2F%5D(autolink%3E.com)%0A%0A%5Bautolink+loses%5D(link_destination+%22%3Chttp%3A%2F%2Fautolink.com%3E%22)%0A%0A%5Bautolink+is+%22absorbed%22+by+inline+link%5D(%3Chttp%3A%2F%2Fautolink.com%3E)%0A%0Alink+inside+link%3F%0A%5B%3Chttp%3A%2F%2Fexample.com%2Fautolink%3E+text%5D(http%3A%2F%2Fexample.com)
 
+### Regarding HTML inlines
+
+    [text](<b>)bold?</b>
+
+    <b>[text</b>](link)
+
+    <b>[text](</b>)
+
 ## Link destination and link title
 
 Inconsistent escape handling in link/autolink destinations: https://github.com/jgm/CommonMark/issues/445
