@@ -132,3 +132,13 @@ For comparison, the same situation with 3 spaces for indentation:
 http://johnmacfarlane.net/babelmark2/?normalize=1&text=some+text%0A+++%60%60%60%0A+++code%0A+++%60%60%60
 
 Most implementation currently consider this an *inline code span* instead of a *code block*!
+
+Link reference definitions already do it right!
+
+```
+[a]: x
+        [b]: y
+[a] and [b]
+```
+
+http://spec.commonmark.org/dingus/?text=%5Ba%5D%3A%20x%0A%20%20%20%20%20%20%20%20%5Bb%5D%3A%20y%0A%0A%5Ba%5D%20and%20%5Bb%5D%0A
