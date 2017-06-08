@@ -1,3 +1,13 @@
+## List items allow different number of leading spaces
+
+http://spec.commonmark.org/0.27/#example-271 allows at least 4 spaces, the reference implementation seems to allow arbitrary many in a similar case.
+
+However, http://spec.commonmark.org/0.27/#example-199 doesn't allow 4 spaces.
+
+The difference may be that one is in the beginning of a list and the other one not, but the spec could be clearer about that.
+
+The whole problem goes away if arbitrary spaces are always allowed (as they should be).
+
 ## Different parts of an inline link have different precedence rules
 
 ### Regarding backticks
