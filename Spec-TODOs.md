@@ -63,6 +63,8 @@ https://github.com/jgm/CommonMark/issues/476#issuecomment-304476887
 
 https://talk.commonmark.org/t/atx-heading-issue-with-tabs/2448
 
+https://talk.commonmark.org/t/proposed-change-in-tab-handling/1219
+
 ## Precedence Rules
 
 Should be simplified and clarified.
