@@ -20,6 +20,8 @@ The normative part should be as short as possible.
 
 https://github.com/jgm/CommonMark/issues/460#issuecomment-293720107
 
+https://talk.commonmark.org/t/consider-rewriting-the-spec-in-a-non-declarative-style/571
+
 ## Move Stuff From Core to Extensions
 
 ... and probably the other way round, too?
