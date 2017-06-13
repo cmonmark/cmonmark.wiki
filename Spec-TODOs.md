@@ -39,6 +39,8 @@ https://talk.commonmark.org/t/what-changed-in-commonmark/
 
 * strike-through
 
+* sub/super script? https://talk.commonmark.org/t/why-there-is-no-syntax-for-subscript-and-supscript/586
+
 ## Handling of Tabs
 
 http://spec.commonmark.org/0.27/#tabs
