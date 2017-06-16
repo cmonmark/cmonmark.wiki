@@ -14,7 +14,7 @@ This page tries to formulate the basic rules of CommonMark without going into th
 
   * (this is currently not specified) The lines are processed top to bottom
     * For each "unclaimed" line it is checked (in order of block precedence) if it can start a block
-    * The following lines can be "peeked"
+    * The following lines cannot be "peeked"
     * If successful, the end of the block is determined, if not, the yet unclaimed line is checked for the next type of block (in order of block precedence).
     * If successful, a new sequence of lines can appear for nested parsing (same rules as top-level block parsing)
 
