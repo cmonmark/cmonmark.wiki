@@ -32,6 +32,6 @@ https://github.com/jgm/CommonMark/pull/459
 
 https://talk.commonmark.org/t/why-is-link-text-not-allowed-to-contain-other-links/2434
 
-## Block quot marker with or without space
+## Block quote marker with or without space
 
 https://github.com/jgm/CommonMark/pull/466
