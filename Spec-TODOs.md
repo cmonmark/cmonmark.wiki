@@ -10,6 +10,8 @@ The *normative* part should be as short as possible.
 
 One should be able to implement a conforming parser during reading the normative part *in a single pass*.
 
+https://talk.commonmark.org/t/is-the-spec-too-big/1967
+
 ## Separate Normative From Non-Normative Text
 
 Normative text should use links the formal definitions like "character" and "space".
