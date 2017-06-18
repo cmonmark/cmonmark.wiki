@@ -1,3 +1,5 @@
+Jupyter-related extensions: https://github.com/jupyter/notebook/issues/2450
+
 ## Tables
 
 https://talk.commonmark.org/t/tables-in-pure-markdown/
