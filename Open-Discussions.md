@@ -47,3 +47,7 @@ not exactly the same, but also interesting: https://talk.commonmark.org/t/refere
 https://github.com/jgm/CommonMark/issues/474
 
 https://talk.commonmark.org/t/when-exactly-should-numeric-character-references-be-replaced/2121
+
+## Backwards Compatibility?
+
+https://talk.commonmark.org/t/is-commonmark-really-markdown-compatible/540
