@@ -39,6 +39,7 @@ https://talk.commonmark.org/t/what-changed-in-commonmark/
 ### Core Stuff That Should/Could Be An Extension
 
 * fenced code blocks
+  * https://talk.commonmark.org/t/tables-vs-fenced-code-blocks-when-is-something-common/411
 * HTML (block and inline)
   * https://talk.commonmark.org/t/make-commonmark-safe-by-default/1265
 * alternative hard break syntax (`\` before line break)
