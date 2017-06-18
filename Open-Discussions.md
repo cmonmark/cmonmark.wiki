@@ -42,7 +42,7 @@ https://talk.commonmark.org/t/referense-link-definitions/1947
 
 not exactly the same, but also interesting: https://talk.commonmark.org/t/reference-links-with-common-base-for-citations-etc/2091
 
-## When are entity references replaces?
+## When are entity references replaced?
 
 https://github.com/jgm/CommonMark/issues/474
 
