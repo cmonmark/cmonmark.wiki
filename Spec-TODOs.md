@@ -24,6 +24,10 @@ https://github.com/jgm/CommonMark/issues/460#issuecomment-293720107
 
 https://talk.commonmark.org/t/consider-rewriting-the-spec-in-a-non-declarative-style/571
 
+## Allow Extensions
+
+https://github.com/jgm/cmark/issues/100
+
 ## Move Stuff From Core to Extensions
 
 ... and probably the other way round, too?
