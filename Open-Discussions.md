@@ -35,3 +35,7 @@ https://talk.commonmark.org/t/why-is-link-text-not-allowed-to-contain-other-link
 ## Block quote marker with or without space
 
 https://github.com/jgm/CommonMark/pull/466
+
+## Multiple label variants for the same link reference definition
+
+https://talk.commonmark.org/t/referense-link-definitions/1947
