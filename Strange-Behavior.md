@@ -102,3 +102,29 @@ According to spec 0.27, both are optional.
 However, if only one of them is present, most implementation require it to be the link destination.
 
 http://johnmacfarlane.net/babelmark2/?normalize=1&text=%5Btext%5D(%22ti(tle%22)
+
+## Is a list reference definition a structural element or not?
+
+https://talk.commonmark.org/t/is-the-link-reference-definition-behavior-under-specified/1218
+
+e.g.: are those two leading blanks?
+
+```
+- [label]: url
+
+
+  text
+```
+
+markdig and markdown-it are probably right:
+http://johnmacfarlane.net/babelmark2/?normalize=1&text=-+%5Blabel%5D%3A+url%0A%0A%0A++text
+
+e.g.: is this list tight or loose?
+
+```
+- [label]: url
+
+  text
+```
+
+Here, MD4C and markdown-it make more sense: http://johnmacfarlane.net/babelmark2/?normalize=1&text=-+%5Blabel%5D%3A+url%0A%0A++text
