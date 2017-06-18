@@ -47,6 +47,7 @@ https://talk.commonmark.org/t/what-changed-in-commonmark/
 ### Extensions that should be Core
 
 * strike-through
+  * https://talk.commonmark.org/t/strikeout-threw-out-strikethrough-strikes-out-throughout/820
 
 * sub/super script? https://talk.commonmark.org/t/why-there-is-no-syntax-for-subscript-and-supscript/586
 
