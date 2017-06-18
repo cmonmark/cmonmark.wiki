@@ -41,3 +41,9 @@ https://github.com/jgm/CommonMark/pull/466
 https://talk.commonmark.org/t/referense-link-definitions/1947
 
 not exactly the same, but also interesting: https://talk.commonmark.org/t/reference-links-with-common-base-for-citations-etc/2091
+
+## When are entity references replaces?
+
+https://github.com/jgm/CommonMark/issues/474
+
+https://talk.commonmark.org/t/when-exactly-should-numeric-character-references-be-replaced/2121
