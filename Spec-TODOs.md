@@ -28,6 +28,8 @@ https://talk.commonmark.org/t/consider-rewriting-the-spec-in-a-non-declarative-s
 
 https://github.com/jgm/cmark/issues/100
 
+https://github.com/jgm/cmark/pull/123
+
 ## Move Stuff From Core to Extensions
 
 ... and probably the other way round, too?
