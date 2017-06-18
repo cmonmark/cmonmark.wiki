@@ -34,10 +34,11 @@ https://github.com/jgm/cmark/issues/100
 
 https://talk.commonmark.org/t/what-changed-in-commonmark/
 
-### Core Stuff That Should Be An Extension
+### Core Stuff That Should/Could Be An Extension
 
 * fenced code blocks
 * HTML (block and inline)
+  * https://talk.commonmark.org/t/make-commonmark-safe-by-default/1265
 * alternative hard break syntax (`\` before line break)
   * https://talk.commonmark.org/t/get-rid-of-two-spaces-to-indicate-explicit-linebreak-in-favor-of-backslash/
 
