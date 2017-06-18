@@ -39,3 +39,5 @@ https://github.com/jgm/CommonMark/pull/466
 ## Multiple label variants for the same link reference definition
 
 https://talk.commonmark.org/t/referense-link-definitions/1947
+
+not exactly the same, but also interesting: https://talk.commonmark.org/t/reference-links-with-common-base-for-citations-etc/2091
