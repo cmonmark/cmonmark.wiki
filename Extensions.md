@@ -25,3 +25,5 @@ https://michelf.ca/projects/php-markdown/extra/#table
 https://kramdown.gettalong.org/syntax.html#tables
 
 docutils tables: http://repo.or.cz/docutils.git/blob/HEAD:/docutils/docutils/parsers/rst/tableparser.py
+
+https://talk.commonmark.org/t/rfc-spec-extension-for-tables-syntax-and-transformation-rules/1910
