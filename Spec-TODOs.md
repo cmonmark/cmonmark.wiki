@@ -76,6 +76,9 @@ https://talk.commonmark.org/t/atx-heading-issue-with-tabs/2448
 
 https://talk.commonmark.org/t/proposed-change-in-tab-handling/1219
 
+Pug (just like Python) doesn't allow mixing tabs and spaces: https://github.com/pugjs/pug/issues/280  
+but CommonMark cannot produce errors, so this isn't an option
+
 ## Precedence Rules
 
 Should be simplified and clarified.
