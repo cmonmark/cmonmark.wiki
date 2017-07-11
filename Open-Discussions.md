@@ -51,3 +51,7 @@ https://talk.commonmark.org/t/when-exactly-should-numeric-character-references-b
 ## Backwards Compatibility?
 
 https://talk.commonmark.org/t/is-commonmark-really-markdown-compatible/540
+
+## Whitespace in code spans
+
+https://talk.commonmark.org/t/leading-and-trailing-white-spaces-in-code-blocks/628
