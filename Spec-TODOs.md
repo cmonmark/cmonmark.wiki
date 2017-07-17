@@ -162,3 +162,7 @@ Link reference definitions already do it right!
 ```
 
 http://spec.commonmark.org/dingus/?text=%5Ba%5D%3A%20x%0A%20%20%20%20%20%20%20%20%5Bb%5D%3A%20y%0A%0A%5Ba%5D%20and%20%5Bb%5D%0A
+
+# CJK support
+
+https://talk.commonmark.org/t/support-for-full-width-formatting-characters/2517/1
