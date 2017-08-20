@@ -31,3 +31,5 @@ docutils tables: http://repo.or.cz/docutils.git/blob/HEAD:/docutils/docutils/par
 https://talk.commonmark.org/t/rfc-spec-extension-for-tables-syntax-and-transformation-rules/1910
 
 https://github.com/jgm/CommonMark/issues/73
+
+https://groups.google.com/forum/?utm_medium=email&utm_source=footer#!msg/pandoc-discuss/r9fAeeV3dSw/HajkQLR2AwAJ
