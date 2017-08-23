@@ -55,3 +55,7 @@ https://talk.commonmark.org/t/is-commonmark-really-markdown-compatible/540
 ## Whitespace in code spans
 
 https://talk.commonmark.org/t/leading-and-trailing-white-spaces-in-code-blocks/628
+
+## Link definition before Setext heading
+
+https://github.com/commonmark/CommonMark/issues/395
