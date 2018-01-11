@@ -65,3 +65,9 @@ https://github.com/commonmark/CommonMark/issues/395
 https://talk.commonmark.org/t/whitespace-in-image-paths/1121
 
 https://github.com/commonmark/CommonMark/issues/503
+
+## Auto-generated header IDs
+
+should this be an extension?
+
+https://talk.commonmark.org/t/feature-request-automatically-generated-ids-for-headers/115
