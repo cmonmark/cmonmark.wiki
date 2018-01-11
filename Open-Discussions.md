@@ -59,3 +59,9 @@ https://talk.commonmark.org/t/leading-and-trailing-white-spaces-in-code-blocks/6
 ## Link definition before Setext heading
 
 https://github.com/commonmark/CommonMark/issues/395
+
+## Whitespace in links/images
+
+https://talk.commonmark.org/t/whitespace-in-image-paths/1121
+
+https://github.com/commonmark/CommonMark/issues/503
