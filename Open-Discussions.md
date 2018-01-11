@@ -16,6 +16,8 @@ Should definitely be an extension, but it probably has implications on the quest
 
 Lists should not interrupt paragraphs, a blank line should be forced.
 
+https://talk.commonmark.org/t/blank-lines-before-lists-revisited/1990
+
 https://talk.commonmark.org/t/enumerated-lists-without-explicit-number-atx-headings-with-explicit-number/
 
 alpha with dot, roman with paren: http://asciidoc.org/userguide.html#_numbered_lists
