@@ -73,3 +73,9 @@ https://github.com/commonmark/CommonMark/issues/503
 should this be an extension?
 
 https://talk.commonmark.org/t/feature-request-automatically-generated-ids-for-headers/115
+
+## linkify bare URLs?
+
+as an extension?
+
+https://talk.commonmark.org/t/markup-collision-with-underscores-in-link-texts/1016
