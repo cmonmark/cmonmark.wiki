@@ -79,3 +79,7 @@ https://talk.commonmark.org/t/feature-request-automatically-generated-ids-for-he
 as an extension?
 
 https://talk.commonmark.org/t/markup-collision-with-underscores-in-link-texts/1016
+
+## embedded audio/video
+
+https://talk.commonmark.org/t/embedded-audio-and-video/441
