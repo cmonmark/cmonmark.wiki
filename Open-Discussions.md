@@ -83,3 +83,7 @@ https://talk.commonmark.org/t/markup-collision-with-underscores-in-link-texts/10
 ## embedded audio/video
 
 https://talk.commonmark.org/t/embedded-audio-and-video/441
+
+## more setext heading levels?
+
+https://talk.commonmark.org/t/third-level-setext-style-headings-with/2664
