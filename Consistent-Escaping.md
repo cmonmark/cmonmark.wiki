@@ -14,9 +14,13 @@ Should it work in link destinations?
 
 Work nearly everywhere, except ...
 
-**Spaces in links with pointy brackets:**
+**pointy brackets around link destinations:**
 
 Pointy brackets allow spaces in link destinations
+
+**URL encoding in link destinations:**
+
+This is probably not a Markdown/CommonMark feature, but it can be used in practice.
 
 ### Areas where some types of escaping works
 
